@@ -1,0 +1,74 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom right, purple, black, fuchsia);
+}
+
+.carousel {
+    max-width: 600px;
+    position: relative;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(86, 0, 86);
+}
+
+.carousel-item {
+    display: none;
+    width: 100%;
+}
+
+.carousel-item-visible {
+    display: block;
+    animation-name: fadeVisibility;
+    animation-duration: 0.5s;
+}
+
+img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.carousel-actions {
+    position: absolute;
+    width: 100%;
+    top: 45%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 20px;
+    color: gray;
+    background-color: whitesmoke;
+    opacity: 0.1;
+    transition: all 0.2s ease;
+}
+
+button:hover,
+button:focus {
+    opacity: 0.5;
+}
+
+
+@keyframes fadeVisibility {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
